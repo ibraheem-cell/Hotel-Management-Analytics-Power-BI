@@ -1,123 +1,84 @@
 # 🏨 Hotel Management Analytics | Power BI
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)
+![Data Analytics](https://img.shields.io/badge/Data%20Analytics-2E8B57?style=for-the-badge)
 
 ## 📌 Project Overview
 
-An end-to-end Data Analytics project developed using Power BI to analyze hotel revenue, bookings, guest behavior, staff performance and operational efficiency.
+An interactive Power BI analytics project designed to evaluate hotel business performance, revenue, booking trends, guest behaviour, room utilization and staff operations.
 
-The project provides actionable business insights through five interactive dashboards.
+The project transforms raw hotel management data into meaningful business insights to support data-driven decision-making.
 
 ## 🎯 Project Objectives
 
-- Analyze revenue and booking trends.
-- Understand guest behavior and loyalty.
-- Monitor cancellations and no-shows.
-- Evaluate hotel and staff performance.
-- Identify operational improvement opportunities.
+- Analyse hotel revenue and booking performance.
+- Identify high-performing hotels and locations.
+- Understand guest preferences and booking behaviour.
+- Evaluate room utilization and demand.
+- Analyse staff distribution and hotel operations.
+- Support strategic business decisions.
+
+## 📊 Key Analysis Areas
+
+| Analysis Area | Description |
+|---|---|
+| Revenue Analysis | Revenue trends and hotel performance |
+| Booking Analysis | Booking patterns and booking channels |
+| Guest Analysis | Guest demographics and loyalty tiers |
+| Room Analysis | Room categories and utilization |
+| Hotel Analysis | Location-wise hotel performance |
+| Staff Analysis | Workforce distribution and operations |
+
+## 📂 Dataset Information
+
+The project contains six interconnected datasets:
+
+| Dataset | Description |
+|---|---|
+| [bookings.csv](./bookings.csv) | Booking and transaction details |
+| [guests.csv](./guests.csv) | Guest profiles and preferences |
+| [hotels.csv](./hotels.csv) | Hotel locations and property details |
+| [rooms.csv](./rooms.csv) | Room information |
+| [staff.csv](./staff.csv) | Employee information |
+| [stays.csv](./stays.csv) | Guest stay records |
 
 ## 🛠️ Tools & Technologies
 
-- Microsoft Power BI
+- Microsoft Power BI Desktop
 - Power Query
-- DAX
-- Data Modeling
-- Data Visualization
-- Interactive Slicers
-- India Shape Map
+- DAX (Data Analysis Expressions)
+- Data Cleaning & Transformation
+- Data Modelling
+- Interactive Data Visualization
 
-## 📂 Dataset Overview
+## 🔄 Project Workflow
 
-| Dataset | Records |
-|---|---:|
-| Bookings | 2,800 |
-| Guests | 350 |
-| Hotels | 25 |
-| Rooms | 600 |
-| Staff | 70 |
-| Stays | 3,200 |
-| **Total** | **7,045** |
+Data Collection → Data Cleaning → Data Transformation → Data Modelling → DAX Calculations → Dashboard Development → Business Insights
 
-## 📊 Key Performance Indicators
+## 💡 Business Value
 
-| KPI | Value |
-|---|---:|
-| Total Booking Amount | 45.82 Million |
-| Total Bookings | 2,800 |
-| Average Booking Value | 16.37K |
-| Total Nights Booked | 9,290 |
-| Total Guests | 350 |
-| Active Staff Rate | 90% |
-| Total Problem Cases | 1,022 |
-| Problem Rate | 32% |
-| No-Show Rate | 17% |
+This project helps hotel management:
 
-## 📈 Dashboard Previews
+- Monitor revenue and operational performance.
+- Identify profitable hotels and customer segments.
+- Understand booking demand and guest preferences.
+- Improve resource allocation and business planning.
 
-### 1. Booking & Revenue Analysis
+## 📥 Power BI Dashboard
 
-![Bookings Dashboard](bookings.png)
+[View and Download Power BI Project](./POWER_BI_HOTEL_MAN_PROJECT.pbix)
 
-Analyzes booking trends, revenue, booking channels and geographical demand.
-
-### 2. Guest & Loyalty Analysis
-
-![Guests Dashboard](guests.png)
-
-Explores guest segmentation, repeat visits, loyalty tiers and revenue contribution.
-
-### 3. Stay Performance Analysis
-
-![Stays Dashboard](stays.png)
-
-Monitors completed stays, cancellations, no-shows and average stay duration.
-
-### 4. Staff & Hotel Performance
-
-![Staff Dashboard](staff.png)
-
-Evaluates staff availability, department distribution and hotel performance.
-
-### 5. Operational Intelligence
-
-![Operations Dashboard](operations.png)
-
-Analyzes operational problems, service requests and property-level performance.
-
-## 💡 Key Business Insights
-
-- Digital booking channels contributed 66.39% of total bookings.
-- Website was the leading booking channel.
-- Mumbai Grand led the displayed hotel revenue ranking.
-- Housekeeping was the largest staff department.
-- Cancellations and no-shows highlight opportunities for operational improvement.
-
-## 🚀 Business Recommendations
-
-- Improve digital booking experiences.
-- Introduce reminders to reduce no-shows.
-- Strengthen guest loyalty programs.
-- Optimize workforce allocation.
-- Improve operational efficiency.
-
-## ⚙️ Project Workflow
-
-Data Collection → Data Cleaning → Data Modeling → DAX Measures → Dashboard Development → Business Insights
-
-## 📥 Explore the Project
-
-Download the [Power BI Dashboard](./POWER_BI_HOTEL_MAN_PROJECT.pbix) and open it using Microsoft Power BI Desktop.
+Open the PBIX file using Microsoft Power BI Desktop to explore the interactive dashboards.
 
 ## 👨‍💻 Author
 
 **Mohammed Ibraheem**
 
-Aspiring Data Analyst | Python | SQL | Excel | Power BI
+Aspiring Data Analyst | Power BI | Python | SQL | Excel
 
 [GitHub Profile](https://github.com/ibraheem-cell)
 
 ---
 
-⭐ If you find this project useful, consider starring the repository.
+⭐ If you find this project useful, consider giving this repository a star!
